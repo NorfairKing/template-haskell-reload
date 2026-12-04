@@ -1,5 +1,6 @@
 name: template-haskell-reload
 version: 0.0.0.0
+synopsis: Reload files during development, bake them into the binary in production
 github: "NorfairKing/template-haskell-reload"
 license: MIT
 author: "Tom Sydney Kerckhove"

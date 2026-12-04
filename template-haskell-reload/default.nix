@@ -12,5 +12,6 @@ mkDerivation {
   testHaskellDepends = [ base containers hspec path text ];
   testToolDepends = [ hspec-discover ];
   homepage = "https://github.com/NorfairKing/template-haskell-reload#readme";
+  description = "Reload files during development, bake them into the binary in production";
   license = lib.licenses.mit;
 }
