@@ -1,7 +1,0 @@
-resolver: lts-24.38
-packages:
-- template-haskell-reload
-system-ghc: true
-nix:
-  enable: false
-with-hpack: hpack
